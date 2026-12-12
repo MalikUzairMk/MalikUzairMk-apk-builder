@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0712">
+<title>MK APK BUILDER</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="logo">MK <span>APK BUILDER</span></div>
+  <div class="admin">ADMIN PANEL</div>
+</header>
+
+<div class="layout">
+
+<aside class="sidebar">
+  <h3>MAIN MENU</h3>
+  <a href="#dashboard">🏠 Dashboard</a>
+  <a href="#builder">📱 APK Builder</a>
+  <a href="#apps">📦 My Apps</a>
+  <a href="#settings">⚙ Settings</a>
+  <a href="#support">💬 Support</a>
+  <div class="side-bottom">MK APK BUILDER<br>Version 1.0</div>
+</aside>
+
+<main class="main">
+
+<section id="dashboard">
+  <div class="welcome">
+    <p class="tag">WELCOME TO MK APK BUILDER</p>
+    <h1>Create Your Own <span>Android App</span></h1>
+    <p>Build Android applications from your website or HTML files.</p>
+  </div>
+
+  <div class="stats">
+    <div class="stat">
+      <div class="stat-icon">📦</div>
+      <h2 id="totalBuilds">0</h2>
+      <p>Total Builds</p>
+    </div>
+    <div class="stat">
+      <div class="stat-icon">📱</div>
+      <h2>Android</h2>
+      <p>Platform</p>
+    </div>
+    <div class="stat">
+      <div class="stat-icon">⚡</div>
+      <h2>Ready</h2>
+      <p>Dashboard</p>
+    </div>
+  </div>
+</section>
+
+<section id="builder" class="panel">
+  <div class="section-title">
+    <div>
+      <span class="tag">APPLICATION GENERATOR</span>
+      <h2>🚀 Create New APK</h2>
+    </div>
+    <span class="badge">ANDROID</span>
+  </div>
+
+  <form id="buildForm">
+
+    <label>Application Name</label>
+    <input id="appName" type="text"
+      placeholder="My Android App" maxlength="40" required>
+
+    <label>Package Name</label>
+    <input id="packageName" type="text"
+      placeholder="com.mk.myapp"
+      pattern="[a-zA-Z][a-zA-Z0-9_]*(\.[a-zA-Z][a-zA-Z0-9_]*)+"
+      required>
+
+    <label>App Version</label>
+    <input id="version" type="text" value="1.0.0" required>
+
+    <label>Application Source</label>
+    <select id="sourceType">
+      <option value="url">Website URL</option>
+      <option value="html">HTML ZIP File</option>
+    </select>
+
+    <div id="urlBox">
+      <label>Website URL</label>
+      <input id="websiteUrl" type="url"
+        placeholder="https://example.com">
+    </div>
+
+    <div id="fileBox" hidden>
+      <label>Upload HTML ZIP</label>
+      <input id="htmlFile" type="file" accept=".zip">
+      <small>ZIP should contain index.html and its assets.</small>
+    </div>
+
+    <label>Application Icon (PNG)</label>
+    <input id="appIcon" type="file" accept="image/png">
+
+    <div id="iconPreview" class="icon-preview" hidden>
+      <img id="previewImage" alt="App icon preview">
+    </div>
+
+    <button type="submit" id="buildBtn">
+      ⚡ BUILD ANDROID APK
+    </button>
+
+  </form>
+
+  <div id="status" class="status" aria-live="polite">
+    Configure your application to get started.
+  </div>
+</section>
+
+<section id="apps" class="panel">
+  <h2>📦 My Applications</h2>
+  <p>Your completed builds will appear here.</p>
+  <div id="appHistory"></div>
+</section>
+
+<section id="settings" class="panel">
+  <h2>⚙ Settings</h2>
+  <p>MK APK BUILDER</p>
+  <p>Build format: Android APK</p>
+  <p>Theme: Purple Neon</p>
+</section>
+
+<section id="support" class="panel">
+  <h2>💬 Contact Support</h2>
+  <p>Need help? Contact our support team.</p>
+  <a class="support-btn" href="https://wa.me/923167546016"
+    target="_blank" rel="noopener">WhatsApp Support</a>
+</section>
+
+<footer>
+  © 2026 MK APK BUILDER
+  <br>Made with ❤️ by Malik Uzair MK
+</footer>
+
+</main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
